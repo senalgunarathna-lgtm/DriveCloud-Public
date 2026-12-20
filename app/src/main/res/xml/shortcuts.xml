@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="toggle_backup"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_pause"
+        android:shortcutShortLabel="@string/shortcut_backup_short"
+        android:shortcutLongLabel="@string/shortcut_backup_long">
+        <intent
+            android:action="com.drivecloud.app.TOGGLE_BACKUP"
+            android:targetPackage="com.drivecloud.app"
+            android:targetClass="com.drivecloud.app.ShortcutActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="backup_now"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_now"
+        android:shortcutShortLabel="@string/shortcut_now_short"
+        android:shortcutLongLabel="@string/shortcut_now_long">
+        <intent
+            android:action="com.drivecloud.app.BACKUP_NOW"
+            android:targetPackage="com.drivecloud.app"
+            android:targetClass="com.drivecloud.app.ShortcutActivity" />
+    </shortcut>
+</shortcuts>

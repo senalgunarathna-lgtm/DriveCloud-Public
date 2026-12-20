@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drawn large: the glyph fills the icon, so it reads well in the launcher's shortcut grid -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="16"
+    android:viewportHeight="16">
+    <group android:translateX="-4" android:translateY="-4">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M6,19h4V5H6v14zM14,5v14h4V5h-4z" />
+    </group>
+</vector>

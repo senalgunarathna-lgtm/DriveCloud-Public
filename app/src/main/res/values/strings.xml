@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">DriveCloud2</string>
+    <string name="widget_description">Space on your drive and when you last backed up</string>
+    <string name="shortcut_backup_short">Pause backup</string>
+    <string name="shortcut_backup_long">Pause or resume backup</string>
+    <string name="shortcut_now_short">Back up now</string>
+    <string name="shortcut_now_long">Look for new photos and videos and back them up now</string>
+</resources>
